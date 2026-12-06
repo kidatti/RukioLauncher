@@ -1,5 +1,15 @@
 # 更新履歴
 
+## v1.7.2 / Build 14 — 2026-12-06
+
+[配布ファイル](https://github.com/kidatti/RukioLauncher/releases/tag/v1.7.2)
+
+- メニューバーのシステム情報を計測する処理のCPU使用率を下げました。
+- 起動ディスクの空き容量は60秒ごとに取得します。パネルを開いたときは次の計測で取得し直します。
+- パネルを閉じている間はパネルの表示内容を更新しないようにしました。メニューバーのグラフは1回の計測につき1回だけ描画します。
+
+Apple Silicon（M1以降）搭載Mac、macOS 14以降に対応します。Developer ID署名・Appleの公証済みです。
+
 ## v1.7.1 / Build 13 — 2026-11-20
 
 [配布ファイル](https://github.com/kidatti/RukioLauncher/releases/tag/v1.7.1)
