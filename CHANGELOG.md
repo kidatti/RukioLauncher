@@ -1,5 +1,15 @@
 # 更新履歴
 
+## v1.8.0 / Build 15 — 2026-12-18
+
+[配布ファイル](https://github.com/kidatti/RukioLauncher/releases/tag/v1.8.0)
+
+- 登録したアプリのアイコンを、メニューバーから開く画面と検索画面に表示できるようにしました。アイコンをクリックするとアプリを起動します。
+- アプリは一覧または検索から登録できます。ドラッグでの並べ替え、登録の解除もマウスで操作できます。
+- 設定バックアップに、登録したアプリと並び順を含めるようにしました。
+
+Apple Silicon（M1以降）搭載Mac、macOS 14以降に対応します。Developer ID署名・Appleの公証済みです。
+
 ## v1.7.2 / Build 14 — 2026-12-06
 
 [配布ファイル](https://github.com/kidatti/RukioLauncher/releases/tag/v1.7.2)
