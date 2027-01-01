@@ -7,4 +7,4 @@ Rukio Launcherのバイナリ配布専用リポジトリです。アプリ本体
 - ダウンロード: https://github.com/kidatti/RukioLauncher/releases/latest
 - 対応環境: Apple Silicon（M1以降）、macOS 14以降
 
-配布ZIPはDeveloper ID署名・Appleの公証済みです。更新するときは、以前のアプリを終了してから、ZIP内のアプリで入れ替えてください。設定の削除は不要です。
+配布するDMGはDeveloper ID署名・Appleの公証済みです。更新するときは、以前のアプリを終了してからDMGを開き、アプリを「Applications」フォルダへドラッグして置き換えてください。設定の削除は不要です。
